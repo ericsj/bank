@@ -71,10 +71,4 @@ Authentication uses a signed JWT (HS256) stored in an `httpOnly`, `sameSite=lax`
 
 ## WIPs
 
-- [ ] **Create unit tests** with Vitest:
-  - Money parsing and formatting (`parseAmountToCents`, `formatCents`).
-  - `TransferService` and `AuthService`, using in-memory repository fakes instead of the database.
-  - JWT signing and verification, including expired and tampered tokens.
-  - Server Actions: input validation and error handling.
-- [ ] **Create integration tests**
 - [ ] **Add mechanism to avoid accidental form resubmission**
