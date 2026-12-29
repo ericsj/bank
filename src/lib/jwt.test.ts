@@ -5,7 +5,7 @@ import {
   SESSION_DURATION_SECONDS,
   signSessionToken,
   verifySessionToken,
-} from "./session-token";
+} from "./jwt";
 
 const SECRET = "a".repeat(32);
 const session = { userId: "user-1", accountId: "account-1" };
